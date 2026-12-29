@@ -1,0 +1,8 @@
+bleak
+bleak-retry-connector
+blesession
+bluetooth-sensor-state-data
+cryptography
+dbus-fast
+home-assistant-bluetooth
+sensor-state-data

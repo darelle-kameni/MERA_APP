@@ -1,0 +1,77 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build output
+frontend/dist/
+
+# Environment files (tous les variantes : .env, .env.prod, .env.bak, ...)
+.env*
+!.env.example
+
+# Editor history / locks
+.history/
+.~lock.*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage
+*.lcov
+.nyc_output
+
+# Cache
+.cache
+.eslintcache
+.npm
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode-test
+.idea/
+.claude/settings.local.json
+
+# Vite
+frontend/.vite/
+vite.config.js.timestamp-*
+
+# Server uploads (runtime data)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Prisma
+backend/prisma/prod.db
+backend/prisma/prod.db-journal
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+
+# Build
+build/Release
+*.tsbuildinfo
+
+# pnpm
+.pnpm-store
+
+# yarn v3
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+Final_pitch_mera.mov
